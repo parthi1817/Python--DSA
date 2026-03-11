@@ -1,0 +1,24 @@
+def generate_inverted_pyramid(n):
+    """
+    Function to return an inverted pyramid pattern of '*' of side n as a list of strings.
+    
+    Parameters:
+    n (int): The number of rows in the inverted pyramid.
+    
+    Returns:
+    list: A list of strings where each string represents a row of the inverted pyramid.
+    """
+    # Your code here
+    pattern=[]
+    for i in range(n):
+        row=""
+        for j in range(i):#left space
+            row+=" "
+        
+        for j in range(2*n-2*i-1):
+            row+="*"
+        for j in range(i):#right spaces
+            row+=" "
+        pattern.append(row)
+    return pattern
+    print(generate_inverted_pyramid(3))
